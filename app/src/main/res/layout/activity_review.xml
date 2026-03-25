@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:fillViewport="true"
+    tools:context=".activity.Review_Activity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/back_icon"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:src="@drawable/back_icon" />
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/montserrat_medium"
+            android:text="@string/ongoing_trip"
+            android:textColor="@color/blue"
+            android:textSize="@dimen/_16ssp" />
+
+        <RelativeLayout
+            android:id="@+id/search_icon_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_8sdp">
+
+            <ImageView
+                android:id="@+id/search_icon"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:src="@drawable/search_icon" />
+
+        </RelativeLayout>
+
+
+        <LinearLayout
+            android:id="@+id/trip_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/search_icon_layout"
+            android:orientation="vertical"
+            android:padding="@dimen/_15sdp">
+
+
+            <RelativeLayout
+                android:id="@+id/edit_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_220sdp">
+
+                <ImageView
+                    android:id="@+id/edit_review_screen"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/edit_icon" />
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/origin_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/textViewTitle"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:fontFamily="@font/montserrat_medium"
+                android:text="@string/hyd_bang"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/_16ssp" />
+
+            <TextView
+                android:id="@+id/description_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/textViewSubtitle"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_5sdp"
+
+                android:fontFamily="@font/montserrat_medium"
+                android:text="@string/a_holiday_on_April"
+                android:textColor="@color/dark_gray"
+                android:textSize="@dimen/_11ssp" />
+        </LinearLayout>
+
+
+        <RelativeLayout
+            android:id="@+id/ongoing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/trip_layout"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/_15sdp">
+
+
+            <ImageView
+                android:id="@+id/onboarding_icon"
+                android:layout_width="@dimen/_10sdp"
+                android:layout_height="@dimen/_10sdp"
+                android:adjustViewBounds="true"
+                android:gravity="center"
+                android:src="@drawable/dot" />
+
+            <TextView
+                android:id="@+id/start_name_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:fontFamily="@font/opensans_regular"
+                android:gravity="center"
+                android:text="@string/bangalore"
+                android:textColor="@color/old_gray"
+                android:textSize="@dimen/_10ssp" />
+
+
+            <TextView
+                android:id="@+id/start_date_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:fontFamily="@font/opensans_regular"
+                android:gravity="center"
+                android:text="@string/may"
+                android:textColor="@color/old_gray"
+                android:textSize="@dimen/_8ssp" />
+
+
+            <ImageView
+                android:id="@+id/destination_icon"
+                android:layout_width="@dimen/_10sdp"
+                android:layout_height="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:adjustViewBounds="true"
+                android:gravity="center"
+                android:src="@drawable/destination" />
+
+            <TextView
+                android:id="@+id/end_name_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:fontFamily="@font/opensans_regular"
+                android:gravity="center"
+                android:text="@string/kabini_national_park_kabini"
+                android:textColor="@color/old_gray"
+                android:textSize="@dimen/_10ssp" />
+
+
+            <TextView
+                android:id="@+id/end_date_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:fontFamily="@font/opensans_regular"
+                android:gravity="center"
+                android:text="@string/may"
+                android:textColor="@color/old_gray"
+                android:textSize="@dimen/_8ssp" />
+        </RelativeLayout>
+
+        <!-- Review Section -->
+        <LinearLayout
+            android:id="@+id/reviewSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/ongoing"
+            android:orientation="horizontal"
+            android:padding="@dimen/_8sdp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/myReviewsButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_4sdp"
+                android:layout_weight="1"
+                android:background="@drawable/review_bacgound"
+
+                android:elevation="@dimen/_10sdp"
+                android:fontFamily="@font/montserrat_regular"
+                android:text="@string/my_reviews"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_11ssp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/allReviewsButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:layout_marginLeft="@dimen/_4sdp"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_4sdp"
+                android:layout_weight="1"
+                android:background="@drawable/transprant_review_background"
+                android:elevation="@dimen/_10sdp"
+                android:fontFamily="@font/montserrat_regular"
+                android:text="@string/all_reviews"
+                android:textAllCaps="false"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/_11ssp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/addReviewButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:layout_marginLeft="@dimen/_4sdp"
+                android:layout_weight="1"
+                android:background="@drawable/transprant_review_background"
+                android:elevation="@dimen/_10sdp"
+                android:fontFamily="@font/montserrat_regular"
+                android:text="@string/add_review"
+                android:textAllCaps="false"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/_11ssp" />
+        </LinearLayout>
+
+        <!-- Search and Reviews List Section -->
+        <LinearLayout
+            android:id="@+id/searchSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/reviewSection"
+            android:orientation="vertical"
+            android:padding="@dimen/_8sdp">
+
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/searchReviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/sreach_background"
+                android:drawableStart="@drawable/ic_baseline_search_24"
+                android:drawablePadding="@dimen/_8sdp"
+                android:fontFamily="@font/montserrat_regular"
+                android:hint="@string/search_reviews"
+                android:padding="@dimen/_8sdp"
+                android:singleLine="true"
+                android:textColor="@color/blue"
+                android:textColorHint="@color/dark_gray"
+                android:textSize="@dimen/_10ssp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/searchSection">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:id="@+id/my_review_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp"
+
+                    android:visibility="gone">
+
+                    <!-- Review Item 1 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/card_background"
+                        android:orientation="horizontal"
+                        android:elevation="@dimen/_10sdp"
+                        android:padding="@dimen/_8sdp">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/_80sdp"
+                            android:layout_height="@dimen/_90sdp">
+
+                            <ImageView
+                                android:id="@+id/image"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/rounded_corner_background"
+                                android:clipToOutline="true"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/splash_background" />
+
+                            <ImageView
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="@dimen/_3sdp"
+                                android:src="@drawable/heart_inactive" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/annapurna_restaurant"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/opensans_regular"
+                                android:text="@string/may"
+                                android:textColor="@color/old_gray"
+                                android:textSize="@dimen/_8ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/a_holiday"
+                                android:textColor="@color/dark_gray"
+                                android:textSize="@dimen/_11ssp" />
+
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Review Item 2 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:elevation="@dimen/_10sdp"
+                        android:background="@drawable/card_background"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_8sdp">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/_80sdp"
+                            android:layout_height="@dimen/_90sdp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/rounded_corner_background"
+                                android:clipToOutline="true"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/splash_background" />
+
+                            <ImageView
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="@dimen/_3sdp"
+                                android:src="@drawable/heart_inactive" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/annapurna_restaurant"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/opensans_regular"
+                                android:text="@string/may"
+                                android:textColor="@color/old_gray"
+                                android:textSize="@dimen/_8ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/a_holiday"
+                                android:textColor="@color/dark_gray"
+                                android:textSize="@dimen/_11ssp" />
+
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                    <!-- Review Item 3 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:elevation="@dimen/_10sdp"
+                        android:background="@drawable/card_background"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_8sdp">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/_80sdp"
+                            android:layout_height="@dimen/_90sdp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/rounded_corner_background"
+                                android:clipToOutline="true"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/splash_background" />
+
+                            <ImageView
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="@dimen/_3sdp"
+                                android:src="@drawable/heart_inactive" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/annapurna_restaurant"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/opensans_regular"
+                                android:text="@string/may"
+                                android:textColor="@color/old_gray"
+                                android:textSize="@dimen/_8ssp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:text="@string/a_holiday"
+                                android:textColor="@color/dark_gray"
+                                android:textSize="@dimen/_11ssp" />
+
+
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/add_review_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="visible">
+
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/signin_cardview"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/ongoing"
+                        android:layout_marginLeft="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginRight="@dimen/_20sdp"
+                        app:cardCornerRadius="@dimen/_10sdp"
+                        app:cardElevation="@dimen/_8sdp">
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="@dimen/_10sdp">
+
+
+                            <TextView
+                                android:id="@+id/sign_textView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="left"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:gravity="center"
+                                android:text="@string/add_a_review"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12ssp" />
+
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:textColorHint="@color/newgray"
+                                app:boxCornerRadiusBottomEnd="@dimen/_12sdp"
+                                app:boxCornerRadiusBottomStart="@dimen/_12sdp"
+                                app:boxCornerRadiusTopEnd="@dimen/_12sdp"
+                                app:boxCornerRadiusTopStart="@dimen/_12sdp"
+                                app:boxStrokeColor="@color/blue"
+                                app:boxStrokeWidth="1dp"
+                                app:hintTextColor="@color/blue">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/title"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/_40sdp"
+                                    android:fontFamily="@font/opensans_regular"
+                                    android:hint="@string/title"
+                                    android:inputType="text"
+                                    android:singleLine="true"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/blue"
+                                    android:textSize="@dimen/_12ssp" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:textColorHint="@color/newgray"
+                                app:boxCornerRadiusBottomEnd="@dimen/_12sdp"
+                                app:boxCornerRadiusBottomStart="@dimen/_12sdp"
+                                app:boxCornerRadiusTopEnd="@dimen/_12sdp"
+                                app:boxCornerRadiusTopStart="@dimen/_12sdp"
+                                app:boxStrokeColor="@color/blue"
+                                app:boxStrokeWidth="1dp"
+                                app:hintTextColor="@color/blue">
+
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/description"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/_60sdp"
+                                    android:fontFamily="@font/opensans_regular"
+                                    android:hint="@string/what_do_you_feel"
+                                    android:inputType="text"
+                                    android:singleLine="true"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/blue"
+                                    android:textSize="@dimen/_12ssp" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+
+                            <TextView
+                                android:id="@+id/add_photo_or_video"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="left"
+                                android:layout_marginTop="@dimen/_20sdp"
+                                android:fontFamily="@font/montserrat_medium"
+                                android:gravity="center"
+                                android:text="@string/add_photo_or_video"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12ssp" />
+
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/cam_background"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageView
+                                        android:layout_width="@dimen/_30sdp"
+                                        android:layout_height="@dimen/_30sdp"
+                                        android:layout_margin="@dimen/_10sdp"
+                                        android:src="@drawable/photo_icon" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_10sdp"
+                                    android:background="@drawable/cam_background"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageView
+                                        android:layout_width="@dimen/_30sdp"
+                                        android:layout_height="@dimen/_30sdp"
+                                        android:layout_margin="@dimen/_10sdp"
+                                        android:src="@drawable/capture_icon" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_10sdp"
+                                    android:background="@drawable/cam_background"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageView
+                                        android:layout_width="@dimen/_30sdp"
+                                        android:layout_height="@dimen/_30sdp"
+                                        android:layout_margin="@dimen/_10sdp"
+                                        android:src="@drawable/video_icon" />
+                                </LinearLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/add"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_alignParentBottom="true"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginRight="@dimen/_20sdp"
+                        android:layout_marginBottom="@dimen/_30sdp"
+                        android:background="@drawable/rounded_button_background"
+                        android:fontFamily="@font/montserrat_regular"
+                        android:text="@string/add_review"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_14ssp" />
+                </LinearLayout>
+
+
+                <!-- <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            </androidx.recyclerview.widget.RecyclerView>-->
+
+
+            </LinearLayout>
+        </ScrollView>
+
+
+    </RelativeLayout>
+</androidx.core.widget.NestedScrollView>

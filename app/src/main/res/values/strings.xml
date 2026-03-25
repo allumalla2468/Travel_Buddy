@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Travel</string>
+    <string name="capture_moments">Capture moments and Share experiences</string>
+    <string name="sign_in">Sign in</string>
+    <string name="user_idemail">User ID/Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="or_login_using_social_media">or login using social media</string>
+    <string name="dont_have_an">Don\'t have an Account yet?</string>
+    <string name="allready_an">Allready have an Account yet?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="phone">Phone</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="plan_capture_share">Plan, Capture, Share</string>
+    <string name="create_a_new_trip">Create a new trip</string>
+    <string name="discover_a_new_way">Discover a new way to cherish your adventures. Seamlessly capture photos, share your unique experiences with friends and fellow travelers.. Write detailed reviews of the places, food joints and any curious finds along the way.</string>
+    <string name="ongoing_trip">Ongoing trip</string>
+    <string name="hyd_bang">Hyderabad to Bangalore</string>
+    <string name="started_on_may">Started on 27th May</string>
+    <string name="may">27th May</string>
+    <string name="previous_trips">Previous trips</string>
+    <string name="view_all">View all</string>
+    <string name="ladakh_bike_trip">Ladakh bike trip</string>
+    <string name="goa">Goa</string>
+    <string name="elephant_safari">Elephant Safari</string>
+    <string name="my_bucket_list">My bucket list</string>
+    <string name="top_review">Top review</string>
+
+    <string name="fill_in_the_basic_details">Fill in the basic details</string>
+    <string name="title">Title</string>
+    <string name="origin">Origin</string>
+    <string name="destination">Destination</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="description">Description</string>
+    <string name="deviation">Deviation</string>
+    <string name="new_trip">New trip</string>
+    <string name="road_trip_to_kabini">Road Trip to Kabini in my Tata Safari Storme</string>
+    <string name="as_the_summer_vacations">As the summer vacations are about to end this week in Bengaluru, I decided to go on a quick road trip with a group of 4 travel enthusiasts</string>
+    <string name="bangalore">Bangalore</string>
+    <string name="kabini_national_park_kabini">Kabini national park, Kabini</string>
+    <string name="add_a_review">Add a review</string>
+    <string name="what_do_you_feel">What do you feel</string>
+    <string name="add_photo_or_video">Add photo or video</string>
+    <string name="add_review">Add review</string>
+    <string name="a_holiday_on_April">A Holiday on 11th April and 14th being a Sunday was an ideal time to sneak away from the heat of the plains of Hyderabad</string>
+
+    <string name="my_reviews">My reviews</string>
+    <string name="all_reviews">All reviews</string>
+    <string name="search_reviews">Search reviews</string>
+    <string name="annapurna_restaurant">Annapurna Restaurant</string>
+    <string name="text">Text</string>
+    <string name="see_all_route">See all reviews for this route</string>
+    <string name="see_all_user">See all reviews for this user</string>
+    <string name="a_holiday">A Holiday on 11th April and 14th being a Sunday was an ideal time to sneak away from the heat of the plains of</string>
+
+    <string name="Private">Private</string>
+    <string name="Public">public</string>
+
+    <string name="navigation_drawer_open">navigation drawer open</string>
+    <string name="navigation_drawer_close">navigation drawer close</string>
+    <string name="username">username</string>
+    <string name="logout">Logout</string>
+</resources>

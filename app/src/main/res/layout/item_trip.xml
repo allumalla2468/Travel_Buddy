@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/_5sdp">
+
+    <FrameLayout
+        android:id="@+id/trip_details"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_height="@dimen/_100sdp">
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/rounded_corner_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/splash_background" />
+
+        <ImageView
+            android:id="@+id/heart_icon_ladakh"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="top|end"
+            android:layout_margin="@dimen/_3sdp"
+            android:src="@drawable/heart_inactive" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/trip1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:fontFamily="@font/montserrat_medium"
+        android:text="@string/ladakh_bike_trip"
+        android:textColor="@color/blue"
+        android:textSize="@dimen/_10sdp" />
+</LinearLayout>

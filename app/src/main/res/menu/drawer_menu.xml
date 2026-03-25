@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_previous_trips"
+        android:icon="@drawable/ic_baseline_where_to_vote_24"
+        android:title="@string/previous_trips" />
+    <item
+        android:id="@+id/nav_bucket_list"
+        android:icon="@drawable/ic_baseline_local_drink_24"
+        android:title="@string/my_bucket_list" />
+    <item
+        android:id="@+id/nav_top_reviews"
+        android:icon="@drawable/ic_baseline_hotel_class_24"
+        android:title="@string/top_review" />
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_baseline_logout_24"
+        android:title="@string/logout" />
+</menu>
